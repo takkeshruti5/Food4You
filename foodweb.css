@@ -1,0 +1,530 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.main {
+    width: 100%;
+    height: auto;
+    background-color: #ffffff;
+}
+
+.pg1 {
+    width: 100%;
+    height: 825px;
+    padding: 40px;
+    background: linear-gradient(-240deg, transparent 60%, #f0eba9 60%);
+}
+
+.pg1d {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.pg1d1 {
+    font-size: 28px;
+    color: #333;
+    display: flex;
+    float: inline-start;
+}
+
+.pg1d2 {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nomob {
+    text-align: right;
+}
+
+.nav {
+    width: 100%;
+    height: 80px;
+    text-align: right;
+}
+
+.nav a {
+    text-decoration: none;
+    padding: 20px;
+    color: black;
+}
+
+.pg1d2 p {
+    font-size: 14px;
+    color: #555;
+}
+
+.pg1mid {
+    width: 100%;
+    height: 400;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.pg1mid1 {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.leaf {
+    display: flex;
+    align-items: center;
+    font-size: 45px;
+    margin-top: -100px;
+    gap: 10px;
+      font-family: "Agbalumo", system-ui;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.dw {
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 70px;
+}
+
+.order {
+    font-size: 20px;
+    font-weight: bold;
+    color: #111;
+    border-bottom: 2px solid rgb(182, 178, 178);
+    width: 350px;
+    height: 20px;
+    padding-bottom: 20px;
+    
+}
+
+
+
+.offer {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+
+}
+
+.offer1 {
+    font-size: 40px;
+    font-weight: 500;
+    float: left;
+
+}
+
+.offer2 {
+    font-size: 75px;
+    margin-top: 5px;
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+.btn-order {
+    padding: 12px 25px;
+    background-color: whitesmoke;
+    border: none;
+    color: black;
+    border: 2px solid black;
+    font-size: 16px;
+    cursor: pointer;
+    height: 60px;
+    width: 135px;
+
+}
+
+.pg1mid2 {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.pg1mid2 img {
+
+    max-width: 500px;
+    height: auto;
+    animation: pic2 12s linear infinite;
+    transform-origin: center center;
+
+}
+
+@keyframes pic2 {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.pg2 {
+    background-color: white;
+    width: 100%;
+    height: 900px;
+}
+
+.choose {
+    width: 100%;
+    height: 150px;
+    text-align: center;
+    padding-top: 30px;
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.choose p {
+    font-size: 40px;
+}
+
+.para {
+    height: 80px;
+    width: 80%;
+    text-align: center;
+}
+
+.para p {
+    text-align: center;
+    padding-left: 350px;
+
+}
+
+.dish {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 0;
+}
+
+.dish::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    background: #f0eba9;
+    transform: translateY(-50%);
+    z-index: 0;
+}
+
+.dish1,
+.dish2,
+.dish3 {
+    width: 400px;
+    height: 350px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+
+}
+
+.dish_name,
+.dish_detial,
+.dish_button{
+    margin-top: 15px;
+    text-align: center;
+    max-width: 400px;
+
+}
+.dish_name{
+    font-family: "Viaoda Libre", serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2px;
+}
+
+.dish_img {
+    position: relative;
+}
+
+.dish_img img {
+    animation: dishes 12s linear infinite;
+  
+
+}
+
+@keyframes dishes {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+.dish_button button {
+    width: 150px;
+    height: 60px;
+    color: black;
+    background: #ffe001;
+    border: 0px;
+    text-align: center;
+}
+
+.pg3 {
+    width: 100%;
+    height: 700px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.pg3 h1{
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.pg3_head p {
+    font-size: 20px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    text-align: center;
+    font-family: "Viaoda Libre", serif;
+    font-weight: bold;
+    font-style: normal;
+    letter-spacing: 2px;
+    
+}
+
+.pg3_head {
+    width: 80%;
+    height: 240px;
+    text-align: center;
+
+}
+
+.event {
+    height: 410px;
+    width: 100%;
+    display: flex;
+    justify-content: 0;
+    align-items: center;
+    box-sizing: border-box;
+
+}
+
+.event1,
+.event3 {
+    height: 310px;
+    width: 30%;
+
+
+
+}
+
+.event2 {
+    width: 40%;
+    height: 410px;
+
+}
+
+.event1 img,
+.event2 img,
+.event3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.pg4 {
+    width: 100%;
+    height: 600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding-left: 200px;
+    color: white;
+    padding-right: 200px;
+}
+
+.pg4_left {
+    width: 50%;
+    height: 400px;
+    padding: 10px;
+    background-image: url(./images/pg4_1.png);
+}
+
+.pg4_right {
+    width: 50%;
+    height: 400px;
+
+
+}
+
+.right1 {
+    width: 100%;
+    height: 180px;
+    background-image: url(./images/pg4_2-1.png);
+    margin-bottom: 40px;
+}
+
+.right2 {
+    width: 100%;
+    height: 180px;
+    background-image: url(./images/pg4_2_2.png);
+
+}
+
+.pg4 p {
+    padding-left: 15px;
+    padding-top: 10px;
+    ;
+    text-align: justify;
+    font-size: 35px;
+    color: white;
+    font-weight: bold;
+}
+
+.pg5 {
+    width: 100%;
+    height: 500px;
+    text-align: center;
+    padding: 30px;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+.pg5 p {
+    font-size: 20px;
+    padding-top: 30px;
+    padding-bottom: 10px;
+}
+
+.pg5 h1 {
+    margin-bottom: 30px;
+}
+
+.form {
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+
+.f_left {
+    width: 50%;
+    float: left;
+    padding-right: 10px;
+    box-sizing: border-box;
+}
+
+.f_right {
+    width: 50%;
+    float: left;
+    box-sizing: border-box;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    color: black;
+    background-color: #ffe001;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #d0c9a4;
+}
+
+.pg6 {
+    width: 100%;
+    height: 580px;
+    color: white;
+    background-image: url(./images/pg6.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-sizing: border-box;
+
+}
+
+.find {
+    color: black;
+    font-weight: bold;
+    background-color: #ffe001;
+    border: 0;
+}
+
+.find:hover {
+    background-color: #d0c9a4;
+}
+
+.pg_6 {
+    width: 80%;
+    margin: auto;
+}
+
+.pg6_text {
+    margin: 10px;
+    padding-left: 15px;
+}
+
+.col {
+    color: #ffe001;
+    float: none;
+    height: 200px;
+    width: 100%;
+    padding: 40px;
+}
+
+.pg6_left {
+    width: 50%;
+    height: 140px;
+    color: white;
+    float: left;
+}
+
+.pg6_right {
+    width: 50%;
+    height: 140px;
+    color: white;
+    float: left;
+
+}
+
+.pg6_last span {
+    vertical-align: text-bottom;
+}
+
+.pg6_last i {
+    color: #ffe001;
+    font-size: 16px;
+}
+
+.allicons i {
+    margin: 15px;
+    font-size: 30px;
+    color: #ffe001;
+}
